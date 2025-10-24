@@ -1,0 +1,508 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/********** Grundfarve på sitet **************/
+body {
+  background-color: #fff9f4;
+}
+
+/********** Logo **************/
+.logo {
+  width: 20%;
+}
+
+/****************** menu ****************/
+
+header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #ffffff;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li {
+  margin-right: 5px;
+}
+
+.menu li:last-child {
+  margin-right: 0;
+}
+
+.menu a {
+  display: block;
+  padding: 10px;
+  color: #333333;
+  font-weight: bold;
+  font-size: 1.5rem;
+  text-decoration: none;
+  transition: color 0.3s;
+  text-align: end;
+}
+
+.menu a:hover {
+  color: #c68550;
+}
+
+.burger {
+  width: 30px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.burger .line {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: #333333;
+  margin-bottom: 5px;
+  transition: 0.2s linear;
+}
+.burger {
+  display: none;
+}
+
+@media screen and (max-width: 800px) {
+  .menu {
+    display: none;
+  }
+  .burger {
+    display: block;
+    background-color: transparent;
+    border: 0;
+  }
+  .burger.active .line:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+    transition: 0.2s linear;
+  }
+
+  .burger.active .line:nth-child(2) {
+    opacity: 0;
+    transition: 0.15s linear;
+  }
+
+  .burger.active .line:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+    transition: 0.2s linear;
+  }
+
+  nav.active .menu {
+    display: block;
+    background-color: #ffffff;
+    position: absolute;
+    top: 94px;
+    left: 0;
+    width: 100%;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+    z-index: 1;
+  }
+
+  nav.active .menu li {
+    margin: 10px 20px;
+  }
+
+  nav.active .menu a {
+    font-size: 24px;
+  }
+}
+
+.knapheader a {
+  text-decoration: none;
+  background-color: white;
+  color: #c39b7a;
+  border: 3px solid;
+  padding: 10px 20px;
+  border-radius: 50px;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.knapheader a:hover {
+  color: black;
+}
+/************ Forside ***********/
+.overskrift {
+  font-size: 10rem;
+  color: #f2e3d7;
+  font-family: "merriweather";
+}
+
+h2 {
+  font-size: 2rem;
+  margin-top: 2rem;
+  text-align: center;
+  padding-bottom: 1.5rem;
+  font-family: "playfair display";
+}
+
+p {
+  font-size: 1.5rem;
+  text-align: left;
+  max-width: 50ch;
+  font-family: "nunito";
+}
+
+.pic2 {
+  margin-top: 2rem;
+  margin-bottom: 4rem;
+  width: 70%;
+  margin: auto;
+  margin-top: 3rem;
+  border: 7px solid #f2e3d7;
+  border-radius: 3px;
+}
+
+.pic3 {
+  width: 100%;
+  border: 7px solid #f2e3d7;
+  border-radius: 3px;
+}
+
+.pic4 {
+  width: 101%;
+  border: 7px solid #f2e3d7;
+  border-radius: 3px;
+}
+
+.billedeogknap1 {
+  position: relative;
+  display: inline-block;
+}
+
+.knap1 {
+  position: absolute;
+  top: 100px;
+  left: 45%;
+  transform: translateX(-50%);
+  background-color: #f6e9dd;
+  color: black;
+  border: none;
+  padding: 10px 40px;
+  border-radius: 15px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.knap1:hover {
+  color: #c68550;
+}
+
+.billedeogknap2 {
+  position: relative;
+  display: inline-block;
+}
+
+.knap2 {
+  position: absolute;
+  top: 100px;
+  left: 45%;
+  transform: translateX(-50%);
+  background-color: #f6e9dd;
+  color: black;
+  border: none;
+  padding: 10px 40px;
+  border-radius: 15px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.knap2:hover {
+  color: #c68550;
+}
+
+.anmeldelse1 {
+  background-color: white;
+  padding: 20px 30px;
+  border-radius: 5px;
+  max-width: 450px;
+  margin-bottom: 30px;
+  border: 3px solid rgb(139, 136, 136);
+  border-radius: 4px;
+}
+.anmeldelse1 h4 {
+  font-weight: bold;
+  font-size: 1.5rem;
+  margin: 10px;
+  font-family: "nunito";
+}
+
+.anmeldelse2 {
+  background-color: white;
+  padding: 20px 30px;
+  border-radius: 5px;
+  max-width: 450px;
+  margin-bottom: 30px;
+  border: 3px solid rgb(139, 136, 136);
+  border-radius: 4px;
+}
+.anmeldelse2 h4 {
+  font-weight: bold;
+  font-size: 1.5rem;
+  margin: 10px;
+  font-family: "nunito";
+}
+
+.stars {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
+
+/************ Yuj-studiet ***********/
+.overskrift2 {
+  font-size: 6rem;
+  color: #f2e3d7;
+  font-family: "merriweather";
+}
+
+.billede6 {
+  margin-top: 40px;
+  border: 7px solid #f2e3d7;
+  border-radius: 3px;
+  padding: 1rem;
+}
+
+.billede7 {
+  margin-bottom: 40px;
+  margin-top: 40px;
+  border: 7px solid #f2e3d7;
+  border-radius: 3px;
+  padding: 1rem;
+}
+
+.pcenter {
+  font-family: "nunito";
+}
+
+/************ Hold ***********/
+.overskrift3 {
+  font-size: 6rem;
+  color: #f2e3d7;
+  font-family: "merriweather";
+}
+
+.hathabillede {
+  margin-top: 2rem;
+  margin-bottom: 4rem;
+  width: 50%;
+  place-self: center;
+  border: 7px solid #cab19d;
+  border-radius: 3px;
+}
+
+.yinbillede {
+  margin-top: 2rem;
+  margin-bottom: 4rem;
+  width: 30%;
+  place-self: center;
+  border: 7px solid #cab19d;
+  border-radius: 3px;
+}
+
+.tilmeldoverskrift {
+  text-align: center;
+}
+
+.tilmeldbillede {
+  width: 90%;
+  margin: auto;
+  margin-bottom: 10rem;
+}
+
+/************ Priser ***********/
+.overskrift4 {
+  font-size: 5rem;
+  color: #f2e3d7;
+  font-family: "merriweather";
+}
+
+.tekst1 {
+  margin: auto;
+  margin-bottom: 3rem;
+}
+
+.yogatime {
+  background-color: #645346;
+  padding: 50px 20px;
+  border-radius: 5px;
+  width: 370px;
+  height: 40rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+@media (min-width: 1024px) {
+  .yogatime {
+    place-self: end;
+  }
+}
+
+.yogatime p {
+  color: white;
+}
+
+.månedligmedlemsskab {
+  background-color: #885a35;
+  padding: 50px 20px;
+  border-radius: 5px;
+  width: 370px;
+  height: 40rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+@media (min-width: 1024px) {
+  .månedligmedlemsskab {
+    place-self: center;
+  }
+}
+
+.månedligmedlemsskab p {
+  color: white;
+}
+
+@media (min-width: 1024px) {
+  .klippekort {
+    place-self: start;
+  }
+}
+
+.klippekort {
+  background-color: #c68957;
+  padding: 50px 20px;
+  border-radius: 5px;
+  width: 370px;
+  height: 40rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.klippekort p {
+  color: white;
+}
+
+.box {
+  background-color: #b3916f;
+  width: 30rem;
+  padding: 45px;
+  border-radius: 10px;
+  margin: auto;
+  margin-top: 50px;
+  margin-bottom: 50px;
+  text-align: center;
+  color: white;
+}
+
+.box p {
+  text-align: center;
+}
+
+.box h3 {
+  font-size: 3rem;
+}
+
+h3 {
+  font-size: 1.5rem;
+  place-self: center;
+  color: white;
+}
+
+.prisen {
+  font-size: 4rem;
+  font-weight: bold;
+  place-self: center;
+}
+
+.pristekst {
+  place-self: center;
+  font-size: 1.2rem;
+}
+
+.købtekst {
+  place-self: center;
+  font-family: "nunito";
+  font-size: 2rem;
+  font-weight: bolder;
+}
+
+/************ Footer ***********/
+footer {
+  background-color: white;
+  padding: 50px;
+}
+
+.footermenu a {
+  text-align: left;
+
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  font-size: 1.5rem;
+  font-family: "nunito";
+  display: block;
+  margin-bottom: 30px;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.footerlogo {
+  width: 60%;
+  margin-top: 10px;
+}
+
+.instagram {
+  width: 20%;
+}
+
+.facebook {
+  width: 18%;
+}
+
+.footerslogan p {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-top: 250px;
+  text-align: center;
+  color: #c68957;
+}
+
+@media (min-width: 1024px) {
+  .footerslogan p {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-top: 22rem;
+    text-align: center;
+  }
+}
+
+@media screen and (max-width: 800px) {
+  .footerslogan p {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-top: 15rem;
+    text-align: center;
+  }
+}
